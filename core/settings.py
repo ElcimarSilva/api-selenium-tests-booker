@@ -8,12 +8,12 @@ from pathlib import Path
 
 try:
     from dotenv import load_dotenv
-    load_dotenv()  # carrega .env da raiz do projeto
+    PROJECT_ROOT = Path(__file__).resolve().parent.parent
+    load_dotenv(PROJECT_ROOT / ".env")
 except ImportError:
-    pass
+    PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # Caminho da raiz do projeto (útil para abrir arquivos locais como formulario.html)
-PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
 # Navegador padrão: "chrome" ou "firefox"
 BROWSER = os.getenv("SELENIUM_BROWSER", "chrome")

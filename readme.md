@@ -1,10 +1,10 @@
-## Links de referencias de apis que serão utilizadas nos testes
+## . Links de referencias de apis que serão utilizadas nos testes
 
 - https://restful-booker.herokuapp.com/apidoc/index.html
 - https://dummyjson.com/docs/recipes#recipes-add## Como usar no Windows
 
 
-# Projeto modelo: Python + Selenium
+## .  Projeto modelo: Python + Selenium
 
 Projeto base para automação de navegador com **Python** e **Selenium**, com estrutura organizada e exemplos didáticos.
 
@@ -24,7 +24,12 @@ Sempre na **raiz do projeto** (onde está `requirements.txt`):
 python tests/yourscript.py
 ```
 
-## Criar um novo robô
+## . Executar testes com pytest:
+    - ```pytest test_assertions_examples.py -v```
+    - ```python -m pytest test_assertions_examples.py -v```
+    - ```pytest -m api -v```
+
+## . Criar um novo robô
 
 1. Use o driver centralizado para não repetir configuração:
 
@@ -40,7 +45,7 @@ finally:
 ```
 
 
-## Gerar o requirements
+## . Gerar o requirements
 
 ```cmd
 pip freeze > requirements.txt
